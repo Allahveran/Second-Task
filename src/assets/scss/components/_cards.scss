@@ -1,0 +1,93 @@
+.card {
+  display: flex;
+      background: #fafafa;
+      padding: 50px;
+      border-radius: 10px;
+  .goldCard {
+    width: 315px;
+    height: 200px;
+    img {
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+      border-radius: 15px;
+    }
+  }
+  .rightSide {
+    padding: 10px 0 0 30px;
+    .topSide {
+      display: flex;
+      gap: 20px;
+      .leftTop {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        h2 {
+          font-family: Poppins, Arial;
+          font-weight: 800;
+        }
+        p {
+          font-family: Poppins, Arial;
+        }
+      }
+      .rightTop {
+        display: block;
+        button {
+          display: block;
+          padding: 14px 30px;
+          border-color: transparent;
+          font-size: 14px;
+          background: #ff6400;
+          border-radius: 25px;
+
+          color: #fff;
+          font-weight: 600;
+        }
+      }
+    }
+    .bottomSide {
+      display: flex;
+      padding-top: 30px;
+      gap: 60px;
+      .left {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        p {
+          font-family: Poppins, Arial;
+          font-weight: 700;
+          font-size: 18px;
+          line-height: normal;
+          color: #000;
+          text-align: left;
+        }
+      }
+      .center {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        p {
+          font-family: Poppins, Arial;
+          font-weight: 700;
+          font-size: 18px;
+          line-height: normal;
+          color: #000;
+          text-align: left;
+        }
+      }
+      .right {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        p {
+          font-family: Poppins, Arial;
+          font-weight: 700;
+          font-size: 18px;
+          line-height: normal;
+          color: #000;
+          text-align: left;
+        }
+      }
+    }
+  }
+}
